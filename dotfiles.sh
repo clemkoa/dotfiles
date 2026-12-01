@@ -8,7 +8,7 @@ which brew &>/dev/null || {
 
 echo "Brew packages"
 echo "Installing command line utilities..."
-brew install z zsh-syntax-highlighting zsh-history-substring-search diff-so-fancy
+brew install zoxide zsh-syntax-highlighting zsh-history-substring-search zsh-autosuggestions fzf diff-so-fancy
 echo "Installing programming languages..."
 brew install pyenv nvm ruby
 echo "Installing applications..."
