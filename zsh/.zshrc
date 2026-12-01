@@ -1,6 +1,16 @@
+# Keep a large, persistent history; append commands as they are entered.
+HISTFILE="$HOME/.zsh_history"
+HISTSIZE=100000
+SAVEHIST=100000
+setopt APPEND_HISTORY INC_APPEND_HISTORY HIST_IGNORE_DUPS HIST_EXPIRE_DUPS_FIRST
+
+# Browse history with Ctrl-R using substring matching.
+export FZF_CTRL_R_OPTS='--exact'
+source /opt/homebrew/opt/fzf/shell/key-bindings.zsh
+
 source ~/.zsh/async.zsh
 source ~/.zsh/prompt.zsh
-source ~/.zsh/autosuggest.zsh
+source /opt/homebrew/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 source /opt/homebrew/etc/profile.d/z.sh
 source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 source /opt/homebrew/share/zsh-history-substring-search/zsh-history-substring-search.zsh
