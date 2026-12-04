@@ -60,11 +60,9 @@ else
     fi
 fi
     unset __conda_setup
-# don't activate conda by default since we do "regular" python dev with pyenv
-conda deactivate
-# <<< conda initialize <<<
 
 if [ -d "/opt/homebrew/opt/ruby/bin" ]; then
   export PATH=/opt/homebrew/opt/ruby/bin:$PATH
   export PATH=`gem environment gemdir`/bin:$PATH
 fi
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
